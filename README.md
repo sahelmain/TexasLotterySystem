@@ -44,8 +44,8 @@ A comprehensive React-based lottery system that simulates the Texas lottery expe
 ## Installation
 
 ### Prerequisites
-- Node.js (v14 or higher)
-- npm or yarn
+- Node.js 22.18 or a newer LTS release
+- npm
 
 ### Setup
 1. Clone the repository:
@@ -56,7 +56,7 @@ cd TexasLotterySystem
 
 2. Install dependencies:
 ```bash
-npm install
+npm ci
 ```
 
 3. Start the development server:
@@ -102,22 +102,22 @@ TexasLotterySystem/
 ├── public/
 │   └── index.html               # Main HTML file
 ├── src/
-│   ├── Admin.js                 # Admin panel for generating winning numbers
-│   ├── App.js                   # Main app component with routing
-│   ├── Home.js                  # Home page with navigation
-│   ├── Login.js                 # Login/registration component
-│   ├── browse_lottery_tickets.js # Ticket browsing and purchasing
-│   ├── MultiTicketPurchase.js   # Bulk ticket purchasing with discounts
-│   ├── TicketFavorites.js       # Favorite numbers management
-│   ├── LotteryStats.js          # Statistics and analytics dashboard
-│   ├── ManageTickets.js         # Admin ticket management
-│   ├── orderHistory.js          # User order history with win checking
-│   ├── prevNumbers.js           # Previous winning numbers display
+│   ├── Admin.jsx                 # Admin panel for generating winning numbers
+│   ├── App.jsx                   # Main app component with routing
+│   ├── Home.jsx                  # Home page with navigation
+│   ├── Login.jsx                 # Login/registration component
+│   ├── browse_lottery_tickets.jsx # Ticket browsing and purchasing
+│   ├── MultiTicketPurchase.jsx   # Bulk ticket purchasing with discounts
+│   ├── TicketFavorites.jsx       # Favorite numbers management
+│   ├── LotteryStats.jsx          # Statistics and analytics dashboard
+│   ├── ManageTickets.jsx         # Admin ticket management
+│   ├── orderHistory.jsx          # User order history with win checking
+│   ├── prevNumbers.jsx           # Previous winning numbers display
 │   ├── App.css                  # App-specific styles
 │   ├── Home.css                 # Home page professional styling
 │   ├── Login.css                # Login page professional styling
 │   ├── style.css                # Global professional styles
-│   └── index.js                 # App entry point
+│   └── index.jsx                 # App entry point
 ├── package.json
 └── README.md
 ```
